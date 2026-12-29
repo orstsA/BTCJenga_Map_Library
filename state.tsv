@@ -19,13 +19,13 @@ bitbox-blog	9.1	A	https://blog.bitbox.swiss/en/rss/	baseline	2026-12-29	BitBox f
 trezor-sec	9.1	A	https://trezor.io/security	baseline	2026-12-29	Trezor advisories
 ledger-tech	9.2	A	https://www.ledger.com/blog/category/tech	baseline	2026-12-29	Ledger tech/flaws
 donjon	9.1	A	https://donjon.ledger.com/	baseline	2026-12-29	chip attacks
-optech	multi	B	https://bitcoinops.org/feed.xml	baseline	2026-12-29	dev weekly
-bitcoincore-rss	5.1	B	https://bitcoincore.org/en/rss.xml	baseline	2026-12-29	Core advisories
-bitcoindev	1.1	B	https://mirror.b10c.me/lists/bitcoindev/new.atom	baseline	2026-12-29	dev list
-bips	2.2	B	https://github.com/bitcoin/bips	baseline	2026-12-29	git; BIP changes
-esma-casp	15.2	B	https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv	baseline	2026-12-29	MiCA register
-ofac	15.3	B	https://www.federalregister.gov/api/v1/documents.json?conditions[agencies][]=foreign-assets-control-office&order=newest&per_page=5	baseline	2026-12-29	sanctions
-cysec-news	15.2	B	https://www.bing.com/news/search?q=CySEC&format=rss	baseline	2026-12-29	lead; confirm at origin
+optech	multi	B	https://bitcoinops.org/feed.xml	n436 (2026-12-22)	2026-12-30	dev weekly
+bitcoincore-rss	5.1	B	https://bitcoincore.org/en/rss.xml	31.4/32.2 (2026-12-29)	2026-12-30	Core advisories
+bitcoindev	1.1	B	https://mirror.b10c.me/lists/bitcoindev/new.atom	Core 31.4/32.2 ann 2026-12-29	2026-12-30	dev list
+bips	2.2	B	https://github.com/bitcoin/bips	open PRs to 2026-12-29 (SHRINCS BIP-363, bip360 p2mr)	2026-12-30	git; BIP changes
+esma-casp	15.2	B	https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv	no new binding rule (ESMA news 2026-12-09); register not diffed	2026-12-30	MiCA register
+ofac	15.3	B	https://www.federalregister.gov/api/v1/documents.json?conditions[agencies][]=foreign-assets-control-office&order=newest&per_page=5	latest doc 2026-10-13, none crypto	2026-12-30	sanctions
+cysec-news	15.2	B	https://www.bing.com/news/search?q=CySEC&format=rss	AML circular + launch-freeze leads (2026-12-27), unconfirmed at origin	2026-12-30	lead; confirm at origin
 keylabs	9.1	C	https://github.com/keylabsio/audits	baseline	2026-12-29	git; audits
 lightning-vulns	10.1	C	https://github.com/ekzyis/lightning-vulns	baseline	2026-12-29	git; LN advisories
 morehouse	10.1	C	https://morehouse.dev/	baseline	2026-12-29	LN researcher
