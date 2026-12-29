@@ -3,15 +3,20 @@
 ## What this is
 This repo is the machine memory for the Bitcoin attack-surface ("Jenga") map.
 Scheduled Claude tasks read and write it each night. People read the map in the
-Claude Project (the live doc). Division of work:
+Claude Project (the live doc) and on the Threats page (the Jenga tower).
+Division of work:
 - **This repo** = the change-detector state and the full, dated findings log.
-- **The Project doc** = the human-facing map and its "what changed" view.
+- **The Threats page** = the live Jenga tower (colours + "What changed lately" timeline).
+- **The Project doc** = the human-facing write-up and its "what changed" view.
 
-## The Project (authoritative source list)
-Live doc (open with the Docs tools): https://claude.ai/artifact/MFm5ckxRyjTc3WybnD3HPD
-Tabs: "Block texts for the Jenga tower", "Source map", "Wallet map".
-**The "Source map" tab is the master list of sources.** Always read it for the
-current sources; this RUNBOOK only assigns them to tasks by section.
+## The two live surfaces
+- Project doc (Docs tools): https://claude.ai/artifact/MFm5ckxRyjTc3WybnD3HPD
+  Tabs: "Block texts for the Jenga tower", "Source map", "Wallet map".
+  **The "Source map" tab is the master list of sources.** Always read it for the
+  current sources; this RUNBOOK only assigns them to tasks by section.
+- Threats page (artifact **60a84e57-bbe3-4a62-9998-75492fd6b073**): the Jenga tower.
+  Its live data is in that artifact's database, collection **threats**, one
+  document per attack id. See "Feeding the live tower" below.
 
 ## The five tasks
 | Task | When (Europe/Chisinau) | Covers |
@@ -23,8 +28,8 @@ current sources; this RUNBOOK only assigns them to tasks by section.
 | D Certificates and roll-up | day 1 of month 00:27 | chip certificates, NIST PQC, slow standards; monthly log roll-up; fold new LESSONS.md lines into this RUNBOOK |
 
 ## How every run works
-The repo is saved **before** the Project doc. If the doc step ever stalls, the
-night's work is already safe in the repo.
+The repo is saved **before** the page db and the Project doc. If a later step
+stalls, the night's work is already safe in the repo.
 1. Read `state.tsv` and `to-check.md` (small; read in full).
 2. Open the Project "Source map" tab; take the sources for your task's sections.
 3. For each source, get the **cheap signal** first: an RSS/Atom item, a git commit, a JSON/CSV field, or a GitHub release tag. For a page with no feed, fetch it and hash the part that matters.
@@ -35,12 +40,58 @@ night's work is already safe in the repo.
 7. If this run learned something about the **method** (a flaky source, a better signal, a false-positive pattern, a tip-off that paid off), append one line to `LESSONS.md`. See `LESSONS.md` for the format.
 8. Update `state.tsv` for every source you checked (new signal + today's date).
 9. **Commit all repo changes in one commit:** `TASK-<A..E> <YYYY-MM-DD> <n> findings`. The repo (findings, lessons, state, tip-offs) is now saved.
-10. **Last, update the Project doc:** the affected block's note and the "Change log"; keep the map's "what changed" current. If this step stalls, the repo already holds the night's work.
+10. **Update the Threats page db** for each attack in your remit that changed (see "Feeding the live tower").
+11. **Last, update the Project doc:** the affected block's note and the "Change log"; keep the map's "what changed" current. If this step stalls, the repo already holds the night's work.
+
+## Feeding the live tower (the Threats page)
+The Jenga tower is the artifact **60a84e57-bbe3-4a62-9998-75492fd6b073**. It reads
+its live data from that artifact's database, collection **threats**, one document
+per attack id. Update the attacks in your remit so the tower colours and the
+"What changed lately" timeline stay current.
+
+Tools: load `mcp__claude-artifacts__db_get` and `mcp__claude-artifacts__db_write`
+with ToolSearch if they are deferred.
+
+Document id = the attack id. Shape:
+`{ "score": { "severity": 1-5, "likelihood": 1-5, "reason": "<one line>", "updated": "YYYY-MM-DD" }, "signals": [ { "date": "YYYY-MM-DD", "title": "<short what changed>", "source": "<name>", "url": "https://..." } ] }`
+
+Per changed attack:
+1. `db_get` collection "threats", id `<attack id>`, slug 60a84e57-bbe3-4a62-9998-75492fd6b073. If it does not exist, start from `{ "signals": [] }`.
+2. Append the new signal to `signals` (dedupe by date+title). Keep at most the 12 newest.
+3. Set `score` from the evidence: severity 1-5, likelihood 1-5, a one-line `reason`, `updated` = today.
+4. `db_write` op "set" with ifVersion (omit ifVersion only if the doc did not exist). One write at a time; wait 2 s between writes.
+
+Update only an attack that really changed this run. Do not rewrite a doc that has no new signal.
+
+Attack map (id — home block — what to watch — owner):
+- quantum-key-recovery — 1.1 — PQC breakage estimates (Google Quantum AI, NIST) — D
+- pq-migration-delay — 1.3 — BIP-360 / bips repo / activation talk — D
+- contested-soft-fork — 2.3 — chain splits, activation disputes (Optech) — B
+- node-crash-bug — 5.1 — Bitcoin Core security advisories, CVEs — B (firmware/code deep check: C)
+- eclipse-attack — 6.1 — eclipse / Sybil research and cases — B
+- transaction-pinning — 7.2 — mempool / replacement, Core release notes — B
+- developer-prosecution — 15.3 — privacy-tool prosecutions (DOJ, courts) — B
+- mining-ban — 15.1 — state mining bans, capital controls — B
+- weak-seed-randomness — 9.1 — maker firmware, seed thefts, Milk Sad / Ill Bloom — A (firmware deep check: C; breaking: E)
+- reseller-tampering — 4.3 — maker reseller / supply advisories — A (deep: C)
+- signing-interface-compromise — 11.1 — exchange / custody signing hacks, Safe — A (breaking: E)
+- customer-data-leak — 13.2 — KYC / shipping-data breaches — A (breaking: E)
+- peg-bug-drain — 10.2 — Liquid / Elements, sidechain pegs — A (deep: C)
+- pool-concentration — 8.1 — pool hashrate share (mempool.space) — A
+- liquidation-cascade — 12.2 — leverage / liquidations (CoinGlass) — A
+- address-poisoning — 14.2 — address-poisoning scam reports — A
+- wrench-attack — 14.1 — physical-coercion attacks (CertiK) — A
+
+C and E append signals to the attacks marked for them; they do not own the others.
+A brand-new kind of attack that is not in this list is **not** added by a task: the
+tower shows only attacks defined in threats.json. Write a to-check line for a human
+to add it, and record the finding in the repo and the Doc as usual.
 
 ## Severity (same as the map)
 - **Red:** a maker or known researcher confirms weak key creation or key loss in a mapped wallet or a library it uses; an active theft or exploit; weak signature randomness.
 - **Yellow:** a new physical attack on a mapped chip; a source removed; a draft rule that would bind.
 - **Green/none:** no change, or routine.
+The tower uses severity 1-5 × likelihood 1-5 (risk 1-25): 1-5 green, 6-11 yellow, 12-19 red, 20-25 flashing red.
 
 ## Tip-offs (one source points to another)
 - A hack in the news (A) -> the same run checks that maker's page, NVD, and the wallet's code file.
@@ -58,8 +109,8 @@ Write tip-offs as `- [ ] <task> <what to check>` in `to-check.md`; clear them wh
 ## Safety (always)
 - Record what happened, when, the source, the fix status. **Never how to carry out an attack.**
 - Never bypass robots.txt or CAPTCHAs. Use feeds, git, official pages.
-- No secrets, keys or tokens in this repo. No private or business information.
-- Do not change the sharing of the map, the Threats tab, or any artifact.
+- No secrets, keys or tokens in this repo or in the page db. No private or business information.
+- Do not change the sharing of the map, the Threats page, or any artifact.
 
 ## Not searched (and why)
 - Live status pages (status.*, the `.observer` status, githubstatus, dns.google, i2p, Tor status, Fedwire): show the current moment, not events; checked on demand during a suspected outage.
