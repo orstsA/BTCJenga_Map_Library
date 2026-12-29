@@ -20,7 +20,7 @@ current sources; this RUNBOOK only assigns them to tasks by section.
 | E Morning catch-up | every day 06:37 | only the fastest theft/exploit feeds (short) |
 | B Protocol and rules | Mon, Wed, Fri 00:41 | Source map "Bitcoin code and network" + "People, law and state" + "Cyprus" |
 | C Audits and code watch | Sunday 00:13 | audits, incident lists, firmware release notes, the Wallet-map code files, research |
-| D Certificates and roll-up | day 1 of month 00:27 | chip certificates, NIST PQC, slow standards; monthly log roll-up |
+| D Certificates and roll-up | day 1 of month 00:27 | chip certificates, NIST PQC, slow standards; monthly log roll-up; fold new LESSONS.md lines into this RUNBOOK |
 
 ## How every run works
 1. Read `state.tsv` and `to-check.md` (small; read in full).
@@ -30,6 +30,7 @@ current sources; this RUNBOOK only assigns them to tasks by section.
 5. For each real change, append one line to `findings/<YYYY-MM>.md`:
    `YYYY-MM-DD | severity | block | source | what changed | fix status`
 6. Leave or clear tip-offs in `to-check.md`.
+6b. If this run learned something about the **method** (a flaky source, a better signal, a false-positive pattern, a tip-off that paid off), append one line to `LESSONS.md`. See `LESSONS.md` for the format.
 7. Update the Project: the affected block's note and the "Change log"; keep the map's "what changed" current.
 8. Update `state.tsv` for every source you checked (new signal + today's date).
 9. Commit all changes in one commit: `TASK-<A..E> <YYYY-MM-DD> <n> findings`.
@@ -50,6 +51,7 @@ Write tip-offs as `- [ ] <task> <what to check>` in `to-check.md`; clear them wh
 - Read in full only `state.tsv` and `to-check.md`. Everything else by feed, git diff, or search.
 - Keep each finding to one or two lines.
 - Task D rolls the previous month's findings into a 5-line summary at the top of that month's file; keep full detail only for the current and previous month.
+- Task D also folds new `LESSONS.md` lines into this RUNBOOK, then trims `LESSONS.md` to the last two months.
 
 ## Safety (always)
 - Record what happened, when, the source, the fix status. **Never how to carry out an attack.**
