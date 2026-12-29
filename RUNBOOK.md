@@ -23,6 +23,8 @@ current sources; this RUNBOOK only assigns them to tasks by section.
 | D Certificates and roll-up | day 1 of month 00:27 | chip certificates, NIST PQC, slow standards; monthly log roll-up; fold new LESSONS.md lines into this RUNBOOK |
 
 ## How every run works
+The repo is saved **before** the Project doc. If the doc step ever stalls, the
+night's work is already safe in the repo.
 1. Read `state.tsv` and `to-check.md` (small; read in full).
 2. Open the Project "Source map" tab; take the sources for your task's sections.
 3. For each source, get the **cheap signal** first: an RSS/Atom item, a git commit, a JSON/CSV field, or a GitHub release tag. For a page with no feed, fetch it and hash the part that matters.
@@ -30,10 +32,10 @@ current sources; this RUNBOOK only assigns them to tasks by section.
 5. For each real change, append one line to `findings/<YYYY-MM>.md`:
    `YYYY-MM-DD | severity | block | source | what changed | fix status`
 6. Leave or clear tip-offs in `to-check.md`.
-6b. If this run learned something about the **method** (a flaky source, a better signal, a false-positive pattern, a tip-off that paid off), append one line to `LESSONS.md`. See `LESSONS.md` for the format.
-7. Update the Project: the affected block's note and the "Change log"; keep the map's "what changed" current.
+7. If this run learned something about the **method** (a flaky source, a better signal, a false-positive pattern, a tip-off that paid off), append one line to `LESSONS.md`. See `LESSONS.md` for the format.
 8. Update `state.tsv` for every source you checked (new signal + today's date).
-9. Commit all changes in one commit: `TASK-<A..E> <YYYY-MM-DD> <n> findings`.
+9. **Commit all repo changes in one commit:** `TASK-<A..E> <YYYY-MM-DD> <n> findings`. The repo (findings, lessons, state, tip-offs) is now saved.
+10. **Last, update the Project doc:** the affected block's note and the "Change log"; keep the map's "what changed" current. If this step stalls, the repo already holds the night's work.
 
 ## Severity (same as the map)
 - **Red:** a maker or known researcher confirms weak key creation or key loss in a mapped wallet or a library it uses; an active theft or exploit; weak signature randomness.
