@@ -1,10 +1,10 @@
 id	section	task	url	last_signal	last_checked	note
-theblock	wide-net	A	https://www.theblock.co/rss.xml	Coinbase Christmas exploit 25 Dec; no other new BTC event	2026-12-30	breaking news
-cointelegraph	wide-net	A	https://cointelegraph.com/rss	no new BTC wallet/protocol event (Coinbase covered)	2026-12-30	breaking news
-milksad	wide-net	A	https://milksad.info/feed.xml	Ill Bloom updates to 2026-08-22; no change	2026-12-30	weak seeds
-illbloom	wide-net	A	https://illbloom.org/	no change (Ill Bloom to Aug 2026, via milksad feed)	2026-12-30	weak seeds (CryptoJS)
+theblock	wide-net	A	https://www.theblock.co/rss.xml	no new BTC theft (Coinbase covered); Putin crypto-mining prison law 29 Dec (reg, for B)	2026-12-30	breaking news
+cointelegraph	wide-net	A	https://cointelegraph.com/rss	Brasil Bitcoin suspected ~$6.7M hack 29 Dec (halted ops); BitOK revises Coinbase theft to ~$87.6M; Save exploit=Solana, BitMart=ongoing dispute	2026-12-30	breaking news
+milksad	wide-net	A	https://milksad.info/feed.xml	no change; newest Ill Bloom Update #22 (2026-08-22)	2026-12-30	weak seeds
+illbloom	wide-net	A	https://illbloom.org/	no change (via milksad feed; to Aug 2026)	2026-12-30	weak seeds (CryptoJS)
 web3great	wide-net	A	https://www.web3isgoinggreat.com/feed/	newest 2026-12-06; no change	2026-12-30	hack tracker
-zachxbt	wide-net	A	https://t.me/s/investigations	live copy stale (Oct 2026); Coinbase trace covered via search (Lookonchain/Darcy)	2026-12-30	ZachXBT channel
+zachxbt	wide-net	A	https://t.me/s/investigations	live copy stale (Oct 2026); nothing new 29-30 Dec	2026-12-30	ZachXBT channel
 socket	supply	A	https://socket.dev/blog	no new malicious-package campaign	2026-12-30	malicious packages
 osv	supply	A	https://osv.dev	baseline	2026-12-29	advisories
 rustsec	supply	A	https://rustsec.org/	newest RUSTSEC-2026-0728 (28 Dec, wsts/zlink); no mapped-wallet crate; no change	2026-12-30	Rust advisories

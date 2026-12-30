@@ -20,3 +20,5 @@ are already in the RUNBOOK.
 ---
 
 2026-12-29 | setup | whole system | baseline. No lessons yet. | none
+2026-12-30 | E | cointelegraph | E caught the Brasil Bitcoin exchange hack that the night sweep's "BTC wallet/protocol" framing passed over; Cointelegraph RSS is the fast signal for exchange/custody hacks | keep E reading Cointelegraph for exchange hacks (signing-interface-compromise), not wallet/protocol only
+2026-12-30 | E | t.me/s/investigations | ZachXBT public channel still serves a stale cached copy (Oct 2026) via WebFetch; no fresh signal | rely on The Block / Cointelegraph for same-day theft news; treat the channel as backup only
