@@ -1,24 +1,24 @@
 id	section	task	url	last_signal	last_checked	note
-theblock	wide-net	A	https://www.theblock.co/rss.xml	baseline	2026-12-29	breaking news
-cointelegraph	wide-net	A	https://cointelegraph.com/rss	baseline	2026-12-29	breaking news
-milksad	wide-net	A	https://milksad.info/feed.xml	baseline	2026-12-29	weak seeds
-illbloom	wide-net	A	https://illbloom.org/	baseline	2026-12-29	weak seeds (CryptoJS)
-web3great	wide-net	A	https://www.web3isgoinggreat.com/feed/	baseline	2026-12-29	hack tracker
-zachxbt	wide-net	A	https://t.me/s/investigations	baseline	2026-12-29	ZachXBT channel
-socket	supply	A	https://socket.dev/blog	baseline	2026-12-29	malicious packages
+theblock	wide-net	A	https://www.theblock.co/rss.xml	Coinbase Christmas exploit 25 Dec; no other new BTC event	2026-12-30	breaking news
+cointelegraph	wide-net	A	https://cointelegraph.com/rss	no new BTC wallet/protocol event (Coinbase covered)	2026-12-30	breaking news
+milksad	wide-net	A	https://milksad.info/feed.xml	Ill Bloom updates to 2026-08-22; no change	2026-12-30	weak seeds
+illbloom	wide-net	A	https://illbloom.org/	no change (Ill Bloom to Aug 2026, via milksad feed)	2026-12-30	weak seeds (CryptoJS)
+web3great	wide-net	A	https://www.web3isgoinggreat.com/feed/	newest 2026-12-06; no change	2026-12-30	hack tracker
+zachxbt	wide-net	A	https://t.me/s/investigations	live copy stale (Oct 2026); Coinbase trace covered via search (Lookonchain/Darcy)	2026-12-30	ZachXBT channel
+socket	supply	A	https://socket.dev/blog	no new malicious-package campaign	2026-12-30	malicious packages
 osv	supply	A	https://osv.dev	baseline	2026-12-29	advisories
-rustsec	supply	A	https://rustsec.org/	baseline	2026-12-29	Rust advisories
-nvd-hw	9.1	A	https://services.nvd.nist.gov/rest/json/cves/2.0?keywordSearch=hardware%20wallet	baseline	2026-12-29	CVEs
-defillama-cex	11.2	A	https://api.llama.fi/cexs	baseline	2026-12-29	exchange flows
-mempool	7.3	A	https://mempool.space	baseline	2026-12-29	fees/mempool
-bitview	8.3	A	https://bitview.space	baseline	2026-12-29	miner income
-forkobserver	2.3	A	https://fork.observer	baseline	2026-12-29	chain splits
-miningpoolobserver	8.2	A	https://miningpool.observer	baseline	2026-12-29	censorship
-coinkite	9.1	A	https://blog.coinkite.com/	baseline	2026-12-29	Coldcard advisories
-bitbox-blog	9.1	A	https://blog.bitbox.swiss/en/rss/	baseline	2026-12-29	BitBox fixes
-trezor-sec	9.1	A	https://trezor.io/security	baseline	2026-12-29	Trezor advisories
-ledger-tech	9.2	A	https://www.ledger.com/blog/category/tech	baseline	2026-12-29	Ledger tech/flaws
-donjon	9.1	A	https://donjon.ledger.com/	baseline	2026-12-29	chip attacks
+rustsec	supply	A	https://rustsec.org/	newest RUSTSEC-2026-0728 (28 Dec, wsts/zlink); no mapped-wallet crate; no change	2026-12-30	Rust advisories
+nvd-hw	9.1	A	https://services.nvd.nist.gov/rest/json/cves/2.0?keywordSearch=hardware%20wallet	0 results in 27-30 Dec window	2026-12-30	CVEs
+defillama-cex	11.2	A	https://api.llama.fi/cexs	routine flows; no solvency/outflow event flagged	2026-12-30	exchange flows
+mempool	7.3	A	https://mempool.space	24h pools: AntPool 26.8%, Foundry 23.6%; no single >40%; top-two ~50%	2026-12-30	fees/mempool
+bitview	8.3	A	https://bitview.space	exposed pubkeys 27.0% of supply; no change	2026-12-30	miner income
+forkobserver	2.3	A	https://fork.observer	no chain split or stale tip	2026-12-30	chain splits
+miningpoolobserver	8.2	A	https://miningpool.observer	no censorship anomaly on landing	2026-12-30	censorship
+coinkite	9.1	A	https://blog.coinkite.com/	newest 23 Dec (Coldcard posts); no advisory/firmware	2026-12-30	Coldcard advisories
+bitbox-blog	9.1	A	https://blog.bitbox.swiss/en/rss/	newest 21 Dec (payment-provider breach notice, pre-baseline); no new	2026-12-30	BitBox fixes
+trezor-sec	9.1	A	https://trezor.io/security	newest advisory 29 Sep; no new	2026-12-30	Trezor advisories
+ledger-tech	9.2	A	https://www.ledger.com/blog/category/tech	newest 15 Dec (OS Randomness report); app 2.6.0 fix published; no new	2026-12-30	Ledger tech/flaws
+donjon	9.1	A	https://donjon.ledger.com/	newest 30 Nov; no new	2026-12-30	chip attacks
 optech	multi	B	https://bitcoinops.org/feed.xml	n436 (2026-12-22)	2026-12-30	dev weekly
 bitcoincore-rss	5.1	B	https://bitcoincore.org/en/rss.xml	31.4/32.2 (2026-12-29)	2026-12-30	Core advisories
 bitcoindev	1.1	B	https://mirror.b10c.me/lists/bitcoindev/new.atom	Core 31.4/32.2 ann 2026-12-29	2026-12-30	dev list
