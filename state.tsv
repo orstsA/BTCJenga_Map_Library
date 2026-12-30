@@ -1,24 +1,24 @@
 id	section	task	url	last_signal	last_checked	note
-theblock	wide-net	A	https://www.theblock.co/rss.xml	no new BTC theft (Coinbase covered); Putin crypto-mining prison law 29 Dec (reg, for B)	2026-12-30	breaking news
-cointelegraph	wide-net	A	https://cointelegraph.com/rss	Brasil Bitcoin suspected ~$6.7M hack 29 Dec (halted ops); BitOK revises Coinbase theft to ~$87.6M; Save exploit=Solana, BitMart=ongoing dispute	2026-12-30	breaking news
-milksad	wide-net	A	https://milksad.info/feed.xml	no change; newest Ill Bloom Update #22 (2026-08-22)	2026-12-30	weak seeds
-illbloom	wide-net	A	https://illbloom.org/	no change (via milksad feed; to Aug 2026)	2026-12-30	weak seeds (CryptoJS)
-web3great	wide-net	A	https://www.web3isgoinggreat.com/feed/	newest 2026-12-06; no change	2026-12-30	hack tracker
-zachxbt	wide-net	A	https://t.me/s/investigations	live copy stale (Oct 2026); nothing new 29-30 Dec	2026-12-30	ZachXBT channel
-socket	supply	A	https://socket.dev/blog	no new malicious-package campaign	2026-12-30	malicious packages
-osv	supply	A	https://osv.dev	baseline	2026-12-29	advisories
-rustsec	supply	A	https://rustsec.org/	newest RUSTSEC-2026-0728 (28 Dec, wsts/zlink); no mapped-wallet crate; no change	2026-12-30	Rust advisories
-nvd-hw	9.1	A	https://services.nvd.nist.gov/rest/json/cves/2.0?keywordSearch=hardware%20wallet	0 results in 27-30 Dec window	2026-12-30	CVEs
-defillama-cex	11.2	A	https://api.llama.fi/cexs	routine flows; no solvency/outflow event flagged	2026-12-30	exchange flows
-mempool	7.3	A	https://mempool.space	24h pools: AntPool 26.8%, Foundry 23.6%; no single >40%; top-two ~50%	2026-12-30	fees/mempool
-bitview	8.3	A	https://bitview.space	exposed pubkeys 27.0% of supply; no change	2026-12-30	miner income
-forkobserver	2.3	A	https://fork.observer	no chain split or stale tip	2026-12-30	chain splits
-miningpoolobserver	8.2	A	https://miningpool.observer	no censorship anomaly on landing	2026-12-30	censorship
-coinkite	9.1	A	https://blog.coinkite.com/	newest 23 Dec (Coldcard posts); no advisory/firmware	2026-12-30	Coldcard advisories
-bitbox-blog	9.1	A	https://blog.bitbox.swiss/en/rss/	newest 21 Dec (payment-provider breach notice, pre-baseline); no new	2026-12-30	BitBox fixes
-trezor-sec	9.1	A	https://trezor.io/security	newest advisory 29 Sep; no new	2026-12-30	Trezor advisories
-ledger-tech	9.2	A	https://www.ledger.com/blog/category/tech	newest 15 Dec (OS Randomness report); app 2.6.0 fix published; no new	2026-12-30	Ledger tech/flaws
-donjon	9.1	A	https://donjon.ledger.com/	newest 30 Nov; no new	2026-12-30	chip attacks
+theblock	wide-net	A	https://www.theblock.co/rss.xml	no new BTC theft (Coinbase covered); Putin crypto-mining prison law 29 Dec (reg, for B)	2026-12-31	breaking news
+cointelegraph	wide-net	A	https://cointelegraph.com/rss	no new BTC theft; Brasil Bitcoin ~$6.7M (29 Dec) + Coinbase ~$87.6M (25 Dec) still the live items; BitOK: attacker prepped ~19 months	2026-12-31	breaking news
+milksad	wide-net	A	https://milksad.info/feed.xml	no change; newest Ill Bloom Update #22 (2026-08-22)	2026-12-31	weak seeds
+illbloom	wide-net	A	https://illbloom.org/	no change (via milksad feed; to Aug 2026)	2026-12-31	weak seeds (CryptoJS)
+web3great	wide-net	A	https://www.web3isgoinggreat.com/feed/	newest 2026-12-06; no change	2026-12-31	hack tracker
+zachxbt	wide-net	A	https://t.me/s/investigations	live copy stale (Oct 2026); no fresh signal	2026-12-31	ZachXBT channel
+socket	supply	A	https://socket.dev/blog	no new malicious-package campaign (newest 23 Dec, non-crypto)	2026-12-31	malicious packages
+osv	supply	A	https://osv.dev	newest bitcoin-adj advisory GHSA-hj9c-qx2w-g7mh (tiny-secp256k1, 2026-11-19); no Dec change	2026-12-31	advisories
+rustsec	supply	A	https://rustsec.org/	newest RUSTSEC-2026-0728 (28 Dec, wsts/zlink); no mapped-wallet crate; no change	2026-12-31	Rust advisories
+nvd-hw	9.1	A	https://services.nvd.nist.gov/rest/json/cves/2.0?keywordSearch=hardware%20wallet	0 results on/after 30 Dec	2026-12-31	CVEs
+defillama-cex	11.2	A	https://api.llama.fi/cexs	routine flows; no solvency/outflow event flagged	2026-12-31	exchange flows
+mempool	7.3	A	https://mempool.space	24h pools: AntPool 26.8%, Foundry 23.6%; no single >40%; top-two ~50%	2026-12-31	fees/mempool
+bitview	8.3	A	https://bitview.space	exposed pubkeys 27.0% of supply; no change	2026-12-31	miner income
+forkobserver	2.3	A	https://fork.observer	no chain split or stale tip (routine single-block forks only)	2026-12-31	chain splits
+miningpoolobserver	8.2	A	https://miningpool.observer	no censorship anomaly	2026-12-31	censorship
+coinkite	9.1	A	https://blog.coinkite.com/	newest 23 Dec (Coldcard posts); no advisory/firmware	2026-12-31	Coldcard advisories
+bitbox-blog	9.1	A	https://blog.bitbox.swiss/en/rss/	newest 23 Dec (SHRINCS explainer; 22 Dec Casa support); no advisory/firmware	2026-12-31	BitBox fixes
+trezor-sec	9.1	A	https://trezor.io/security	newest advisory 29 Sep; no new	2026-12-31	Trezor advisories
+ledger-tech	9.2	A	https://www.ledger.com/blog/category/tech	newest 15 Dec (OS Randomness report); app 2.6.0 fix published; no new	2026-12-31	Ledger tech/flaws
+donjon	9.1	A	https://donjon.ledger.com/	newest 30 Nov; no new	2026-12-31	chip attacks
 optech	multi	B	https://bitcoinops.org/feed.xml	n436 (2026-12-22)	2026-12-30	dev weekly
 bitcoincore-rss	5.1	B	https://bitcoincore.org/en/rss.xml	31.4/32.2 (2026-12-29)	2026-12-30	Core advisories
 bitcoindev	1.1	B	https://mirror.b10c.me/lists/bitcoindev/new.atom	Core 31.4/32.2 ann 2026-12-29	2026-12-30	dev list
