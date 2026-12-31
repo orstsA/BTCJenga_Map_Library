@@ -19,13 +19,13 @@ bitbox-blog	9.1	A	https://blog.bitbox.swiss/en/rss/	newest 23 Dec (SHRINCS expla
 trezor-sec	9.1	A	https://trezor.io/security	newest advisory 29 Sep; no new	2026-12-31	Trezor advisories
 ledger-tech	9.2	A	https://www.ledger.com/blog/category/tech	newest 15 Dec (OS Randomness report); app 2.6.0 fix published; no new	2026-12-31	Ledger tech/flaws
 donjon	9.1	A	https://donjon.ledger.com/	newest 30 Nov; no new	2026-12-31	chip attacks
-optech	multi	B	https://bitcoinops.org/feed.xml	n436 (2026-12-22)	2026-12-30	dev weekly
-bitcoincore-rss	5.1	B	https://bitcoincore.org/en/rss.xml	31.4/32.2 (2026-12-29)	2026-12-30	Core advisories
-bitcoindev	1.1	B	https://mirror.b10c.me/lists/bitcoindev/new.atom	Core 31.4/32.2 ann 2026-12-29	2026-12-30	dev list
-bips	2.2	B	https://github.com/bitcoin/bips	open PRs to 2026-12-29 (SHRINCS BIP-363, bip360 p2mr)	2026-12-30	git; BIP changes
-esma-casp	15.2	B	https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv	no new binding rule (ESMA news 2026-12-09); register not diffed	2026-12-30	MiCA register
-ofac	15.3	B	https://www.federalregister.gov/api/v1/documents.json?conditions[agencies][]=foreign-assets-control-office&order=newest&per_page=5	latest doc 2026-10-13, none crypto	2026-12-30	sanctions
-cysec-news	15.2	B	https://www.bing.com/news/search?q=CySEC&format=rss	AML circular + launch-freeze leads (2026-12-27), unconfirmed at origin	2026-12-30	lead; confirm at origin
+optech	multi	B	https://bitcoinops.org/feed.xml	n436 (2026-12-22) still newest; no change	2027-01-01	dev weekly
+bitcoincore-rss	5.1	B	https://bitcoincore.org/en/rss.xml	31.4/32.2 (2026-12-29) still newest; no advisory/CVE after 29 Dec (rss stored copy lags to Nov, cross-checked via bitcoindev)	2027-01-01	Core advisories
+bitcoindev	1.1	B	https://mirror.b10c.me/lists/bitcoindev/new.atom	post-quantum signature design threads only to 31 Dec (SHRINCS-ZK, Waystone/P2MR, CHECKSIGMUX, Hashed-Bitmap; owner D); no chain-split/eclipse/pinning/node-crash item for B attacks	2027-01-01	dev list
+bips	2.2	B	https://github.com/bitcoin/bips	PR #2440 BIP-388 wpkh fix merged 31 Dec (minor descriptor fix); #2430 bip360 p2mr hardening + #2400 bip77 errata (29 Dec); no mapped-attack change	2027-01-01	git; BIP changes
+esma-casp	15.2	B	https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv	no new binding MiCA/CASP rule (newest crypto-relevant ESMA news 2026-12-09; site items to 23 Dec non-crypto); register not diffed	2027-01-01	MiCA register
+ofac	15.3	B	https://www.federalregister.gov/api/v1/documents.json?conditions[agencies][]=foreign-assets-control-office&order=newest&per_page=5	latest doc 2026-10-13, none crypto; no change	2027-01-01	sanctions
+cysec-news	15.2	B	https://www.bing.com/news/search?q=CySEC&format=rss	AML/CTF safeguards statement confirmed via Cyprus Mail 27 Dec; CySEC on-site AI reviews 2027 lead (27-29 Dec); product-launch-freeze power still unconfirmed; origin cysec.gov.cy robots-blocked	2027-01-01	lead; confirm at origin
 keylabs	9.1	C	https://github.com/keylabsio/audits	baseline	2026-12-29	git; audits
 lightning-vulns	10.1	C	https://github.com/ekzyis/lightning-vulns	baseline	2026-12-29	git; LN advisories
 morehouse	10.1	C	https://morehouse.dev/	baseline	2026-12-29	LN researcher
