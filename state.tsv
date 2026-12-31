@@ -1,6 +1,6 @@
 id	section	task	url	last_signal	last_checked	note
-theblock	wide-net	A	https://www.theblock.co/rss.xml	no new BTC theft (Coinbase covered); Putin crypto-mining prison law 29 Dec (reg, for B)	2026-12-31	breaking news
-cointelegraph	wide-net	A	https://cointelegraph.com/rss	no new BTC theft; Brasil Bitcoin ~$6.7M (29 Dec) + Coinbase ~$87.6M (25 Dec) still the live items; BitOK: attacker prepped ~19 months	2026-12-31	breaking news
+theblock	wide-net	A	https://www.theblock.co/rss.xml	no new BTC theft (Coinbase covered); Putin crypto-mining prison law 29 Dec (reg, for B); 06:37 catch-up: no new theft/leak	2026-12-31	breaking news
+cointelegraph	wide-net	A	https://cointelegraph.com/rss	no new BTC theft; Brasil Bitcoin ~$6.7M (29 Dec) + Coinbase ~$87.6M (25 Dec) still the live items; BitOK: attacker prepped ~19 months; 06:37 catch-up: Coinbase loss now company-confirmed ~$87.5M (same incident), Bittensor $39M hack is non-BTC altnet, no new BTC theft	2026-12-31	breaking news
 milksad	wide-net	A	https://milksad.info/feed.xml	no change; newest Ill Bloom Update #22 (2026-08-22)	2026-12-31	weak seeds
 illbloom	wide-net	A	https://illbloom.org/	no change (via milksad feed; to Aug 2026)	2026-12-31	weak seeds (CryptoJS)
 web3great	wide-net	A	https://www.web3isgoinggreat.com/feed/	newest 2026-12-06; no change	2026-12-31	hack tracker
