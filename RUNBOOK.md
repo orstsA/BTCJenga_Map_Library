@@ -112,6 +112,12 @@ Write tip-offs as `- [ ] <task> <what to check>` in `to-check.md`; clear them wh
 - No secrets, keys or tokens in this repo or in the page db. No private or business information.
 - Do not change the sharing of the map, the Threats page, or any artifact.
 
+## Operating notes (folded from LESSONS, to 2027-01)
+- Theft/exchange news: Cointelegraph RSS is the fast same-day signal for exchange/custody hacks (signing-interface-compromise); E reads it for exchange hacks, not wallet/protocol items only. It caught the Brasil Bitcoin hack the night sweep's framing passed over.
+- ZachXBT public channel (t.me/s/investigations) serves a stale cached copy via WebFetch; rely on The Block / Cointelegraph for same-day theft news and treat the channel as a backup only.
+- WebFetch serves stored copies about one day old for same-day RSS/JSON; the 01:53 A run sees only up to the prior day, so the 06:37 E catch-up covers that day's breaking items.
+- sec-certs Atom feeds (e.g. the Tangem chip cert) emit frequent metadata-only "Certificate changed" entries (keyword counts, hashes, scheme data); treat only substantive events (revocation, expiry, protection-profile or EAL change) as findings, and record the rest in state.tsv.
+
 ## Not searched (and why)
 - Live status pages (status.*, the `.observer` status, githubstatus, dns.google, i2p, Tor status, Fedwire): show the current moment, not events; checked on demand during a suspected outage.
 - Single BIP pages / en.bitcoin.it: the change is caught in the `bitcoin/bips` repo (task B).
