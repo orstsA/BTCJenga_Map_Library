@@ -1,10 +1,10 @@
 id	section	task	url	last_signal	last_checked	note
-theblock	wide-net	A	https://www.theblock.co/rss.xml	no new BTC theft (Coinbase/Brasil Bitcoin still the live items); late-Dec ECC-cryptanalysis cluster 30-31 Dec (NSA elliptic-curve PQC notice; AI-ECC claim) flagged to D; Cambodia NK laundering arrest (not a new theft)	2027-01-01	breaking news
-cointelegraph	wide-net	A	https://cointelegraph.com/rss	no new BTC theft; BTC short squeeze to ~$51K, ~$350M BTC shorts liquidated 31 Dec (benign; 12.2 routine); Bittensor $39M is non-BTC altnet; Coinbase ~$87.5M (25 Dec) + Brasil Bitcoin ~$6.7M (29 Dec) still live, no recovery/filing	2027-01-01	breaking news
-milksad	wide-net	A	https://milksad.info/feed.xml	no change; newest Ill Bloom Update #22 (2026-08-22)	2027-01-01	weak seeds
-illbloom	wide-net	A	https://illbloom.org/	no change (via milksad feed; to Aug 2026)	2027-01-01	weak seeds (CryptoJS)
+theblock	wide-net	A	https://www.theblock.co/rss.xml	no new BTC theft (Coinbase/Brasil Bitcoin still the live items); late-Dec ECC-cryptanalysis cluster 30-31 Dec (NSA elliptic-curve PQC notice; AI-ECC claim) flagged to D; Cambodia NK laundering arrest (not a new theft); E 06:37 catch-up: no new BTC theft	2027-01-01	breaking news
+cointelegraph	wide-net	A	https://cointelegraph.com/rss	no new BTC theft; BTC short squeeze to ~$51K, ~$350M BTC shorts liquidated 31 Dec (benign; 12.2 routine); Bittensor $39M is non-BTC altnet; Coinbase ~$87.5M (25 Dec) + Brasil Bitcoin ~$6.7M (29 Dec) still live, no recovery/filing; E 06:37: no new BTC theft (Bittensor 19-incident link + BN254-curve $500M warning are non-BTC/altnet, to D)	2027-01-01	breaking news
+milksad	wide-net	A	https://milksad.info/feed.xml	no change; newest Ill Bloom Update #22 (2026-08-22); E 06:37: no change	2027-01-01	weak seeds
+illbloom	wide-net	A	https://illbloom.org/	no change (via milksad feed; to Aug 2026); E 06:37: no change	2027-01-01	weak seeds (CryptoJS)
 web3great	wide-net	A	https://www.web3isgoinggreat.com/feed/	newest 2026-12-06; no change	2027-01-01	hack tracker
-zachxbt	wide-net	A	https://t.me/s/investigations	live copy stale (Oct 2026); no fresh signal	2027-01-01	ZachXBT channel
+zachxbt	wide-net	A	https://t.me/s/investigations	live copy stale (Oct 2026); no fresh signal; E 06:37: still stale (Oct 2026), no fresh signal	2027-01-01	ZachXBT channel
 socket	supply	A	https://socket.dev/blog	no new crypto-wallet malicious-package campaign (newest 23 Dec, non-crypto)	2027-01-01	malicious packages
 osv	supply	A	https://osv.dev	api.osv.dev query route not fetchable this run; no change seen via socket/rustsec; prior newest bitcoin-adj advisory GHSA-hj9c-qx2w-g7mh (tiny-secp256k1, 2026-11-19)	2027-01-01	advisories
 rustsec	supply	A	https://rustsec.org/	no mapped-wallet crate advisory; newest RUSTSEC-2026-0728 (28 Dec, wsts/zlink); no change	2027-01-01	Rust advisories
