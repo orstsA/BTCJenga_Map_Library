@@ -1,24 +1,24 @@
 id	section	task	url	last_signal	last_checked	note
-theblock	wide-net	A	https://www.theblock.co/rss.xml	no new BTC theft (Coinbase/Brasil Bitcoin still the live items); late-Dec ECC-cryptanalysis cluster 30-31 Dec (NSA elliptic-curve PQC notice; AI-ECC claim) flagged to D; Cambodia NK laundering arrest (not a new theft); E 06:37 catch-up: no new BTC theft	2027-01-01	breaking news
-cointelegraph	wide-net	A	https://cointelegraph.com/rss	no new BTC theft; BTC short squeeze to ~$51K, ~$350M BTC shorts liquidated 31 Dec (benign; 12.2 routine); Bittensor $39M is non-BTC altnet; Coinbase ~$87.5M (25 Dec) + Brasil Bitcoin ~$6.7M (29 Dec) still live, no recovery/filing; E 06:37: no new BTC theft (Bittensor 19-incident link + BN254-curve $500M warning are non-BTC/altnet, to D)	2027-01-01	breaking news
-milksad	wide-net	A	https://milksad.info/feed.xml	no change; newest Ill Bloom Update #22 (2026-08-22); E 06:37: no change	2027-01-01	weak seeds
-illbloom	wide-net	A	https://illbloom.org/	no change (via milksad feed; to Aug 2026); E 06:37: no change	2027-01-01	weak seeds (CryptoJS)
-web3great	wide-net	A	https://www.web3isgoinggreat.com/feed/	newest 2026-12-06; no change	2027-01-01	hack tracker
-zachxbt	wide-net	A	https://t.me/s/investigations	live copy stale (Oct 2026); no fresh signal; E 06:37: still stale (Oct 2026), no fresh signal	2027-01-01	ZachXBT channel
-socket	supply	A	https://socket.dev/blog	no new crypto-wallet malicious-package campaign (newest 23 Dec, non-crypto)	2027-01-01	malicious packages
-osv	supply	A	https://osv.dev	api.osv.dev query route not fetchable this run; no change seen via socket/rustsec; prior newest bitcoin-adj advisory GHSA-hj9c-qx2w-g7mh (tiny-secp256k1, 2026-11-19)	2027-01-01	advisories
-rustsec	supply	A	https://rustsec.org/	no mapped-wallet crate advisory; newest RUSTSEC-2026-0728 (28 Dec, wsts/zlink); no change	2027-01-01	Rust advisories
-nvd-hw	9.1	A	https://services.nvd.nist.gov/rest/json/cves/2.0?keywordSearch=hardware%20wallet	0 results for 30 Dec-01 Jan window	2027-01-01	CVEs
-defillama-cex	11.2	A	https://api.llama.fi/cexs	routine year-end flows (Binance -205M, Bitstamp -152M 24h; CoinW 24h > weekly - watch only); no solvency/run event flagged	2027-01-01	exchange flows
-mempool	7.3	A	https://mempool.space	24h pools: F2Pool ~18.7% top; top-two ~36%; no single >40%	2027-01-01	fees/mempool
-bitview	8.3	A	https://bitview.space	exposed pubkeys 27.0% of supply; no change	2027-01-01	miner income
-forkobserver	2.3	A	https://fork.observer	page is JS-rendered (no machine-readable signal this run); no chain-split item in B feeds (optech/bitcoindev); presumed routine	2027-01-01	chain splits
-miningpoolobserver	8.2	A	https://miningpool.observer	no censorship anomaly reported	2027-01-01	censorship
-coinkite	9.1	A	https://blog.coinkite.com/	newest 23 Dec (Coldcard posts); no advisory/firmware	2027-01-01	Coldcard advisories
-bitbox-blog	9.1	A	https://blog.bitbox.swiss/en/rss/	newest 23 Dec (SHRINCS explainer); 21 Dec payment-provider breach probe still the latest security item; no new advisory/firmware	2027-01-01	BitBox fixes
-trezor-sec	9.1	A	https://trezor.io/security	newest advisory 29 Sep; no new	2027-01-01	Trezor advisories
-ledger-tech	9.2	A	https://www.ledger.com/blog/category/tech	newest 15 Dec (OS Randomness report); app 2.6.0 fix published; no new	2027-01-01	Ledger tech/flaws
-donjon	9.1	A	https://donjon.ledger.com/	newest 30 Nov; no new	2027-01-01	chip attacks
+theblock	wide-net	A	https://www.theblock.co/rss.xml	no new BTC theft; feed stored copy still to 31 Dec (Bittensor, NSA elliptic-curve PQC notice, Vitalik PQC-wallet, Cambodia NK laundering arrest, Kaspersky fake-Android-VPN wallet-key malware - all the prior run's window, none a mapped-wallet/BTC theft); nothing past the 01-01 A/E sweep	2027-01-02	breaking news
+cointelegraph	wide-net	A	https://cointelegraph.com/rss	no new BTC theft; feed stored copy still to 31 Dec; short squeeze (~$350M BTC shorts liquidated 31 Dec) already recorded (12.2 routine); $500M privacy-protocol withdrawal warning + Bittensor 19-incident link are non-BTC/altnet; Coinbase + Brasil Bitcoin still the live items	2027-01-02	breaking news
+milksad	wide-net	A	https://milksad.info/feed.xml	no change; newest Ill Bloom Update #22 (2026-08-22)	2027-01-02	weak seeds
+illbloom	wide-net	A	https://illbloom.org/	no change (via milksad feed; to Aug 2026)	2027-01-02	weak seeds (CryptoJS)
+web3great	wide-net	A	https://www.web3isgoinggreat.com/feed/	newest 2026-12-06; no change	2027-01-02	hack tracker
+zachxbt	wide-net	A	https://t.me/s/investigations	live copy stale (Oct 2026); no fresh signal	2027-01-02	ZachXBT channel
+socket	supply	A	https://socket.dev/blog	no new crypto-wallet malicious-package campaign (newest 23 Dec, non-crypto: pyxcp, Steam-session Chrome extensions)	2027-01-02	malicious packages
+osv	supply	A	https://osv.dev	api.osv.dev query route still not fetchable this run; no change seen via socket/rustsec cross-check; prior newest bitcoin-adj advisory GHSA-hj9c-qx2w-g7mh (tiny-secp256k1, 2026-11-19)	2027-01-02	advisories
+rustsec	supply	A	https://rustsec.org/	newest RUSTSEC-2026-0752 (01 Jan 2027, zbus); 29 Dec-01 Jan cluster is risc0/snark-verifier/zk/falcon-rust/zbus - none a mapped Bitcoin-wallet crate; no mapped-wallet crate advisory	2027-01-02	Rust advisories
+nvd-hw	9.1	A	https://services.nvd.nist.gov/rest/json/cves/2.0?keywordSearch=hardware%20wallet	0 results for 31 Dec-02 Jan window	2027-01-02	CVEs
+defillama-cex	11.2	A	https://api.llama.fi/cexs	no solvency/run event; largest 24h outflow CoinW -~$3.0M (~6%% of ~$51M TVL, small absolute); Binance/Bybit/Bitstamp net inflow 24h; weekly Bybit -508M/Binance -477M small vs TVL	2027-01-02	exchange flows
+mempool	7.3	A	https://mempool.space	24h pools: F2Pool ~18.7%% top; top-two ~36%% (AntPool/Foundry tied 2nd); no single >40%	2027-01-02	fees/mempool
+bitview	8.3	A	https://bitview.space	exposed pubkeys 27.0%% of supply; no change	2027-01-02	miner income
+forkobserver	2.3	A	https://fork.observer	page is JS-rendered (no machine-readable signal this run); no chain-split item in B feeds (optech/bitcoindev); presumed routine	2027-01-02	chain splits
+miningpoolobserver	8.2	A	https://miningpool.observer	no censorship anomaly reported	2027-01-02	censorship
+coinkite	9.1	A	https://blog.coinkite.com/	newest 23 Dec (Coldcard posts); no advisory/firmware	2027-01-02	Coldcard advisories
+bitbox-blog	9.1	A	https://blog.bitbox.swiss/en/rss/	newest 23 Dec (SHRINCS explainer); 21 Dec payment-provider breach probe still the latest security item; no new advisory/firmware	2027-01-02	BitBox fixes
+trezor-sec	9.1	A	https://trezor.io/security	newest advisory 29 Sep; no new	2027-01-02	Trezor advisories
+ledger-tech	9.2	A	https://www.ledger.com/blog/category/tech	newest 15 Dec (OS Randomness report); app 2.6.0 fix published; no new	2027-01-02	Ledger tech/flaws
+donjon	9.1	A	https://donjon.ledger.com/	newest 30 Nov; no new	2027-01-02	chip attacks
 optech	multi	B	https://bitcoinops.org/feed.xml	n436 (2026-12-22) still newest; no change	2027-01-01	dev weekly
 bitcoincore-rss	5.1	B	https://bitcoincore.org/en/rss.xml	31.4/32.2 (2026-12-29) still newest; no advisory/CVE after 29 Dec (rss stored copy lags to Nov, cross-checked via bitcoindev)	2027-01-01	Core advisories
 bitcoindev	1.1	B	https://mirror.b10c.me/lists/bitcoindev/new.atom	post-quantum signature design threads only to 31 Dec (SHRINCS-ZK, Waystone/P2MR, CHECKSIGMUX, Hashed-Bitmap; owner D); no chain-split/eclipse/pinning/node-crash item for B attacks	2027-01-01	dev list
